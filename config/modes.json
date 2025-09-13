@@ -1,0 +1,18 @@
+{
+  "simulate": {
+    "description": "Use fixtures only, no writes.",
+    "writes": false,
+    "vendors": false
+  },
+  "dry-run": {
+    "description": "Hit vendors, write to staging, generate diffs/reports.",
+    "writes": true,
+    "vendors": true
+  },
+  "live": {
+    "description": "Commit to DB, refresh caches.",
+    "writes": true,
+    "vendors": true,
+    "commit": true
+  }
+}

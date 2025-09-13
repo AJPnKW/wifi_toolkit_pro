@@ -1,0 +1,8 @@
+{
+  "default_mode": "simulate",
+  "log_level": "DEBUG",
+  "export_formats": ["json", "csv", "txt", "m3u", "m3u8"],
+  "ui_theme": "light",
+  "mentorship_mode": true,
+  "tooltips_enabled": true
+}
